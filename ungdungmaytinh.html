@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+
+</head>
+<body>
+<h2>Caculator</h2>
+<table>
+<tr>
+  <td><input type="text" id="number_1"></td>
+  <td><input type="text" id="number_2"></td>
+</tr>
+  <tr>
+    <td><button onclick="cong()">Cộng</button><button onclick="tru()">Trừ</button><button onclick="nhan()">Nhân</button><button onclick="chia()">Chia</button></td>
+
+
+
+  </tr>
+  <tr>
+    <td id="ketqua">Kết quả</td>
+  </tr>
+</table>
+<script>
+  function cong() {
+    let number_1 = Number(document.getElementById('number_1').value);
+    let number_2 = Number(document.getElementById('number_2').value);
+    let ketqua = number_1 + number_2;
+    document.getElementById('ketqua').innerHTML = ketqua;
+  }
+  function tru() {
+    let number_1 = Number(document.getElementById('number_1').value);
+    let number_2 = Number(document.getElementById('number_2').value);
+    let ketqua = number_1 - number_2;
+    document.getElementById('ketqua').innerHTML = ketqua;
+  }
+  function nhan() {
+    let number_1 = Number(document.getElementById('number_1').value);
+    let number_2 = Number(document.getElementById('number_2').value);
+    let ketqua = number_1 * number_2;
+    document.getElementById('ketqua').innerHTML = ketqua;
+  }
+  function chia() {
+    let number_1 = Number(document.getElementById('number_1').value);
+    let number_2 = Number(document.getElementById('number_2').value);
+    let ketqua = number_1 / number_2;
+    document.getElementById('ketqua').innerHTML = ketqua;
+  }
+
+
+
+
+
+
+
+</script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<table>
+    <tr>
+        <th>Vật lí</th>
+        <td><input type="number" id="vatli"></td>
+    </tr>
+    <tr>
+        <th>Hóa học</th>
+        <td><input type="number" id="hoahoc"></td>
+    </tr>
+    <tr>
+        <th>Sinh học</th>
+        <td><input type="number" id="sinhhoc"></td>
+    </tr>
+    <tr>
+        <td><input type="button" onclick="tinhdiem()" value="Tính điểm TB"></td>
+        <td><input type="button" onclick="tinhtong()" value="Tính tổng điểm"></td>
+    </tr>
+    <tr>
+        <td id="ketquatb"></td>
+        <td id="ketquatong"></td>
+    </tr>
+
+</table>
+</body>
+</html>
+<script>
+    function tinhdiem(){
+
+        let vatli = Number(document.getElementById('vatli').value);
+        let hoahoc = Number(document.getElementById('hoahoc').value);
+        let sinhhoc = Number(document.getElementById('sinhhoc').value);
+
+
+        let diemtrungbinh = (vatli + hoahoc + sinhhoc)/3;
+        document.getElementById('ketquatb').innerHTML=diemtrungbinh;
+
+    }
+    function tinhtong(){
+        let vatli = Number(document.getElementById('vatli').value);
+        let hoahoc = Number(document.getElementById('hoahoc').value);
+        let sinhhoc = Number(document.getElementById('sinhhoc').value);
+        let tong = vatli + hoahoc + sinhhoc;
+        document.getElementById('ketquatong').innerHTML=tong;
+    }
+
+
+</script>
